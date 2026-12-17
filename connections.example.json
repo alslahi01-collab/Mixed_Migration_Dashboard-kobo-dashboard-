@@ -1,0 +1,9 @@
+{
+  "kobo": {
+    "data_source_url": "https://kobo.drc.ngo/api/v2/assets/<ASSET_UID>/data/?format=json&limit=1000",
+    "api_token_optional": "<OPTIONAL_TOKEN_DO_NOT_COMMIT_REAL_TOKEN>"
+  },
+  "local_file": "Use Import file in the dashboard",
+  "google_drive_excel_url": "",
+  "onedrive_excel_url": ""
+}
